@@ -1,6 +1,8 @@
 # 🌐 Network Security Analysis (Wireshark & Nmap)
 
-Every open port is a potential entry point. Every packet tells a story. This project uses Wireshark and Nmap to uncover what's exposed on a network, analyze how systems are communicating, and identify risks before an attacker does.
+Every open port is a potential entry point. Every packet tells a story.
+
+This project uses Wireshark and Nmap to uncover what's exposed on a network, analyze how systems are communicating, and identify risks before an attacker does.
 
 ---
 
