@@ -2,8 +2,7 @@
 
 Every open port is a potential entry point. Every packet tells a story. 
 This project uses Wireshark and Nmap to map active devices on a virtual 
-network, identify exposed services, and surface potential vulnerabilities 
-— simulating the reconnaissance and analysis phase of a real network 
+network, identify exposed services, and surface potential vulnerabilities, simulating the reconnaissance and analysis phase of a real network 
 security assessment.
 
 ---
